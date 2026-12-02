@@ -1,0 +1,50 @@
+{
+  "name": "Tamanna Joshi",
+  "headline": "PGDM Student | Finance & Business Management",
+  "location": "New Delhi, India",
+  "phone": "9560108297",
+  "email": "Tammanajoshi997@gmail.com",
+  "linkedin": "https://www.linkedin.com/in/tamanna-joshi-195076338/",
+  "summary": "Motivated and detail-oriented B.Com (Hons.) graduate from the University of Delhi, currently pursuing a PGDM at Fortune Institute of International Business (FIIB), New Delhi. Completed a Stenography course from YMCA, developing strong communication, documentation, and organizational skills. Eager to build a career in business management through continuous learning, analytical thinking, and teamwork.",
+  "education": [
+    {
+      "qualification": "PGDM",
+      "institution": "Fortune Institute of International Business (FIIB), New Delhi",
+      "year": "2026 – Present"
+    },
+    {
+      "qualification": "Bachelor of Commerce (Hons.)",
+      "institution": "University of Delhi (School of Open Learning)",
+      "year": "2023 – 2025"
+    },
+    {
+      "qualification": "12th Standard",
+      "institution": "Government Co-Ed Sr. Secondary School, Preet Vihar",
+      "year": "2022"
+    },
+    {
+      "qualification": "10th Standard",
+      "institution": "Rishabh Public School",
+      "year": "2020"
+    }
+  ],
+  "skills": [
+    "Communication",
+    "Documentation",
+    "Organizational Skills",
+    "Analytical Thinking",
+    "Teamwork",
+    "MS Office",
+    "Business Management Fundamentals",
+    "Problem Solving"
+  ],
+  "certifications": [
+    "Stenography Course – YMCA"
+  ],
+  "interests": [
+    "Business Management",
+    "Marketing",
+    "Organizational Development"
+  ],
+  "projects": []
+}
